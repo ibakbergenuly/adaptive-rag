@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+cohere
+faiss-cpu
+numpy
+tiktoken
+pydantic
+httpx

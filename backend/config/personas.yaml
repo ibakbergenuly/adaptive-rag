@@ -1,0 +1,15 @@
+Exec:
+    k: 12
+    threshold: 0.78
+    ctx: 2000
+    lambda: 0.8
+Support:
+    k: 20
+    threshold: 0.72
+    ctx: 3000
+    lambda: 0.75
+Legal:
+    k: 40
+    threshold: 0.65
+    ctx: 6000
+    lambda: 0.7
